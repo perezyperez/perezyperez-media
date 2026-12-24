@@ -2,7 +2,7 @@
  "fecha": "2027-03-03",
  "nombre": "18_III",
  "tipo": "carrusel",
- "caption": "Three last frames from Nerja, ending with the evening.\n\nResidential concept study.\n\n—\nTres últimas imágenes de Nerja, que terminan con la tarde.\n\nEstudio conceptual de vivienda.\n\n#PerezYPerezStudio #Nerja #ArchitecturalDetails #Dusk #Materiality",
+ "caption": "The last visit to the house above the sea: the upper terrace, the outdoor stair, the bathroom, and the evening.\n\nResidential concept study.\n\n—\nLa última visita a la casa sobre el mar: la terraza alta, la escalera exterior, el baño y la tarde.\n\nEstudio conceptual de vivienda.\n\n#PerezYPerezStudio #Nerja #ArchitecturalDetails #Dusk #Materiality",
  "files": [
   {
    "media_type": "IMAGE",
@@ -15,6 +15,14 @@
   {
    "media_type": "IMAGE",
    "image_url": "https://raw.githubusercontent.com/perezyperez/perezyperez-media/main/2027-03-03_18_III/03.jpg"
+  },
+  {
+   "media_type": "IMAGE",
+   "image_url": "https://raw.githubusercontent.com/perezyperez/perezyperez-media/main/2027-03-03_18_III/04.jpg"
+  },
+  {
+   "media_type": "IMAGE",
+   "image_url": "https://raw.githubusercontent.com/perezyperez/perezyperez-media/main/2027-03-03_18_III/05.jpg"
   }
  ]
 }
